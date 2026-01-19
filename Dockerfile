@@ -17,7 +17,7 @@ EXPOSE 8080
 
 # Set environment variables
 ENV PORT=8080
-ENV LOG_LEVEL=INFO
+ENV LOG_LEVEL=DEBUG
 
 # Run the server
 CMD ["python", "server.py"]

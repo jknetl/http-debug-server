@@ -49,7 +49,7 @@ deactivate
 To build the Docker image locally:
 
 ```bash
-docker build -t http-debug-server .
+docker build -t jknetl/http-debug-server .
 ```
 
 ### Running with Docker
@@ -57,17 +57,11 @@ docker build -t http-debug-server .
 Run the pre-built image:
 
 ```bash
-docker run -it jknetl/http-debug-server
-```
-
-Or run your locally built image:
-
-```bash
-docker run -p 8080:8080 http-debug-server
+docker run -it -p 8080:8080 jknetl/http-debug-server
 ```
 
 With custom configuration:
 
 ```bash
-docker run -e PORT=3000 -e LOG_LEVEL=DEBUG -p 3000:3000 http-debug-server
+docker run -it -e PORT=3000 -e LOG_LEVEL=DEBUG -p 3000:3000 jknetl/http-debug-server
 ```
