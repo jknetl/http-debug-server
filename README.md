@@ -10,3 +10,11 @@ Also it contains two additional useful endpoints:
 ## Logging
 
 The server logs each request to the standard out. It logs request method, hostname, and path. When `DEBUG` logging is enabled it also includes request  headers, and body.
+
+## Distribution
+
+The server is distributed as dockerfile and it can be run using:
+
+```bash
+docker run -it jknetl/http-debug-server
+```
